@@ -1,0 +1,54 @@
+# CUSTOMER SERVICE TICKET API
+
+## 1. Introduction
+Customer Service Ticket API is a Python-based backend application developed using FastAPI. It helps manage customer complaints and support requests.
+
+## 2. Objectives
+- To create customer support tickets.
+- To assign tickets to agents.
+- To update ticket status.
+- To search and filter tickets.
+- To track SLA deadlines.
+- To maintain audit records.
+
+## 3. Technologies Used
+- Python
+- FastAPI
+- SQLAlchemy
+- SQLite Database
+- Pydantic
+- Pytest
+- Uvicorn
+
+## 4. Main Features
+1. Create Ticket
+2. View All Tickets
+3. Search Tickets
+4. Assign Tickets
+5. Update Ticket Status
+6. Priority Filtering
+7. SLA Tracking
+8. Audit Trail
+9. Logging
+10. Error Handling
+
+## 5. Project Structure
+- data – Stores database-related files.
+- docs – Stores project documentation.
+- logs – Stores application logs.
+- src – Contains application source code.
+- tests – Contains automated test cases.
+- README.md – Project information.
+- requirements.txt – Required Python packages.
+
+## 6. API Testing
+The API was tested using Swagger UI and Pytest.
+
+Total Test Cases: 4
+
+Passed: 4
+
+Failed: 0
+
+## 7. Conclusion
+The Customer Service Ticket API successfully manages customer support tickets. It provides ticket creation, assignment, status updates, searching, SLA tracking and audit records. All four automated test cases passed successfully.
